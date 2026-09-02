@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<link rel="stylesheet" href="style.css">
+<title>Race</title>
+</head>
+<body>  
+<div class="layer" id="bgFundo"></div>
+<div class="layer" id="cercaFundo"></div>
+<div class="layer" id="turfeChao">
+  <div class="linhaChegada" id="largada"></div>
+  <div class="linhaChegada" id="meiada"></div>
+  <div class="linhaChegada" id="chegada"></div>
+</div>
+<div id="cavalosContainer"></div>
+<div class="layer" id="cerca"></div>
+
+<div id="hud">
+  <h2 id="lap-counter">VOLTA 0 / 0</h2>
+  <span id="dist-counter" class="distConta">0m / 0m</span>
+  <span id="playerSaldo" class="playerSaldo" style="color: #4ade80;">Saldo: $1000</span>
+  <div id="placar"></div>
+</div>
+
+<div id="minimapaContainer">
+  <div class="pontinhoTrack"></div>
+</div>
+
+<div id="apostasPainel">
+  <h2>🎰 FAÇA SUAS APOSTAS! 🎰</h2>
+  <div id="apostasTimer">Tempo: 15s</div>
+  <div id="apostasOpcoes"></div>
+</div>
+
+<div id="ganhadorOverlay">
+  <div id="ganhadorTexto">
+    <h1>🏆 VENCEDOR! 🏆</h1>
+    <p id="ganhadorNome"></p>
+    <div id="apostasResultado"></div>
+  </div>
+</div>
+
+<button id="botaoPortao">Abrir Portões</button>
+<button id="botaoStart" style="display: none;">▶ Iniciar Corrida</button>
+
+<script src="script.js"></script>
+</body>
+</html>
