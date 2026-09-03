@@ -1,17 +1,5 @@
 document.addEventListener('DOMContentLoaded', () => {
 
-    function rnjesus(seed) {
-        return function() {
-            var t = seed += 0x6D2B79F5;
-            t = Math.imul(t ^ t >>> 15, t | 1);
-            t ^= t + Math.imul(t ^ t >>> 7, t | 61);
-            return ((t ^ t >>> 14) >>> 0) / 4294967296;
-        }
-    }
-
-    const raceSeed = 40028922; 
-    const random = rnjesus(raceSeed);
-
     const spriteConfig = {
         frameAlt: 48,
         frameLarg: 64,
@@ -39,18 +27,18 @@ document.addEventListener('DOMContentLoaded', () => {
     };
 
     const cavalos = [
-        { id: 1, name: "Aston Machan", color: "#8c0204", pos: 0, speed: 0, raia: 0, strategy: estrategias.lider, stats: { max: 5.6 + random() * 0.8, stamina: 45 + random() * 15, acceleration: 0.012 + random() * 0.01, momentum: random() }, totalApostas: 0 },
-        { id: 2, name: "Vodka", color: "#feed1b", pos: 0, speed: 0, raia: 1, strategy: estrategias.stalker, stats: { max: 5.6 + random() * 0.8, stamina: 45 + random() * 15, acceleration: 0.012 + random() * 0.01, momentum: random() }, totalApostas: 0 },
-        { id: 3, name: "Daiwa Scarlet", color: "#1c66fc", pos: 0, speed: 0, raia: 2, strategy: estrategias.lider, stats: { max: 5.6 + random() * 0.8, stamina: 45 + random() * 15, acceleration: 0.012 + random() * 0.01, momentum: random() }, totalApostas: 0 },
-        { id: 4, name: "Mejiro McQueen", color: "#5cabb0", pos: 0, speed: 0, raia: 3, strategy: estrategias.sentinela, stats: { max: 5.6 + random() * 0.8, stamina: 45 + random() * 15, acceleration: 0.012 + random() * 0.01, momentum: random() }, totalApostas: 0 },
-        { id: 5, name: "Rice Shower", color: "#f2dfce", pos: 0, speed: 0, raia: 4, strategy: estrategias.stalker, stats: { max: 5.6 + random() * 0.8, stamina: 45 + random() * 15, acceleration: 0.012 + random() * 0.01, momentum: random() }, totalApostas: 0 },
-        { id: 6, name: "Narita Taishin", color: "#8c4a9c", pos: 0, speed: 0, raia: 5, strategy: estrategias.stalker, stats: { max: 5.6 + random() * 0.8, stamina: 45 + random() * 15, acceleration: 0.012 + random() * 0.01, momentum: random() }, totalApostas: 0 },
-        { id: 7, name: "Tokai Teio", color: "#635636", pos: 0, speed: 0, raia: 6, strategy: estrategias.sentinela, stats: { max: 5.6 + random() * 0.8, stamina: 45 + random() * 15, acceleration: 0.012 + random() * 0.01, momentum: random() }, totalApostas: 0 },
-        { id: 8, name: "Kitasan Black", color: "#c46244", pos: 0, speed: 0, raia: 7, strategy: estrategias.stalker, stats: { max: 5.6 + random() * 0.8, stamina: 45 + random() * 15, acceleration: 0.012 + random() * 0.01, momentum: random() }, totalApostas: 0 },
-        { id: 9, name: "Satono Diamond", color: "#87a36e", pos: 0, speed: 0, raia: 8, strategy: estrategias.stalker, stats: { max: 5.6 + random() * 0.8, stamina: 45 + random() * 15, acceleration: 0.012 + random() * 0.01, momentum: random() }, totalApostas: 0 },
-        { id: 10, name: "Gold Ship", color: "#eeeeee", pos: 0, speed: 0, raia: 9, strategy: estrategias.stalker, stats: { max: 5.6 + random() * 0.8, stamina: 45 + random() * 15, acceleration: 0.012 + random() * 0.01, momentum: random() }, totalApostas: 0 },
-        { id: 11, name: "Manhattan Café", color: "#2c2a2c", pos: 0, speed: 0, raia: 10, strategy: estrategias.stalker, stats: { max: 5.6 + random() * 0.8, stamina: 45 + random() * 15, acceleration: 0.012 + random() * 0.01, momentum: random() }, totalApostas: 0 },
-        { id: 12, name: "Haru Urara", color: "#6be083", pos: 0, speed: 0, raia: 11, strategy: estrategias.stalker, stats: { max: 5.6 + random() * 0.8, stamina: 45 + random() * 15, acceleration: 0.012 + random() * 0.01, momentum: random() }, totalApostas: 0 }
+        { id: 1, name: "Aston Machan", color: "#8c0204", pos: 0, speed: 0, raia: 0, strategy: estrategias.lider, stats: { max: 5.6 + Math.random() * 0.8, stamina: 45 + Math.random() * 15, acceleration: 0.012 + Math.random() * 0.01, momentum: Math.random() }, totalApostas: 0 },
+        { id: 2, name: "Vodka", color: "#feed1b", pos: 0, speed: 0, raia: 1, strategy: estrategias.stalker, stats: { max: 5.6 + Math.random() * 0.8, stamina: 45 + Math.random() * 15, acceleration: 0.012 + Math.random() * 0.01, momentum: Math.random() }, totalApostas: 0 },
+        { id: 3, name: "Daiwa Scarlet", color: "#1c66fc", pos: 0, speed: 0, raia: 2, strategy: estrategias.lider, stats: { max: 5.6 + Math.random() * 0.8, stamina: 45 + Math.random() * 15, acceleration: 0.012 + Math.random() * 0.01, momentum: Math.random() }, totalApostas: 0 },
+        { id: 4, name: "Mejiro McQueen", color: "#5cabb0", pos: 0, speed: 0, raia: 3, strategy: estrategias.sentinela, stats: { max: 5.6 + Math.random() * 0.8, stamina: 45 + Math.random() * 15, acceleration: 0.012 + Math.random() * 0.01, momentum: Math.random() }, totalApostas: 0 },
+        { id: 5, name: "Rice Shower", color: "#f2dfce", pos: 0, speed: 0, raia: 4, strategy: estrategias.stalker, stats: { max: 5.6 + Math.random() * 0.8, stamina: 45 + Math.random() * 15, acceleration: 0.012 + Math.random() * 0.01, momentum: Math.random() }, totalApostas: 0 },
+        { id: 6, name: "Narita Taishin", color: "#8c4a9c", pos: 0, speed: 0, raia: 5, strategy: estrategias.stalker, stats: { max: 5.6 + Math.random() * 0.8, stamina: 45 + Math.random() * 15, acceleration: 0.012 + Math.random() * 0.01, momentum: Math.random() }, totalApostas: 0 },
+        { id: 7, name: "Tokai Teio", color: "#635636", pos: 0, speed: 0, raia: 6, strategy: estrategias.sentinela, stats: { max: 5.6 + Math.random() * 0.8, stamina: 45 + Math.random() * 15, acceleration: 0.012 + Math.random() * 0.01, momentum: Math.random() }, totalApostas: 0 },
+        { id: 8, name: "Kitasan Black", color: "#c46244", pos: 0, speed: 0, raia: 7, strategy: estrategias.stalker, stats: { max: 5.6 + Math.random() * 0.8, stamina: 45 + Math.random() * 15, acceleration: 0.012 + Math.random() * 0.01, momentum: Math.random() }, totalApostas: 0 },
+        { id: 9, name: "Satono Diamond", color: "#87a36e", pos: 0, speed: 0, raia: 8, strategy: estrategias.stalker, stats: { max: 5.6 + Math.random() * 0.8, stamina: 45 + Math.random() * 15, acceleration: 0.012 + Math.random() * 0.01, momentum: Math.random() }, totalApostas: 0 },
+        { id: 10, name: "Gold Ship", color: "#eeeeee", pos: 0, speed: 0, raia: 9, strategy: estrategias.stalker, stats: { max: 5.6 + Math.random() * 0.8, stamina: 45 + Math.random() * 15, acceleration: 0.012 + Math.random() * 0.01, momentum: Math.random() }, totalApostas: 0 },
+        { id: 11, name: "Manhattan Café", color: "#2c2a2c", pos: 0, speed: 0, raia: 10, strategy: estrategias.stalker, stats: { max: 5.6 + Math.random() * 0.8, stamina: 45 + Math.random() * 15, acceleration: 0.012 + Math.random() * 0.01, momentum: Math.random() }, totalApostas: 0 },
+        { id: 12, name: "Haru Urara", color: "#6be083", pos: 0, speed: 0, raia: 11, strategy: estrategias.stalker, stats: { max: 5.6 + Math.random() * 0.8, stamina: 45 + Math.random() * 15, acceleration: 0.012 + Math.random() * 0.01, momentum: Math.random() }, totalApostas: 0 }
     ];
 
     
@@ -133,7 +121,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 </div>
             `;
             elements.container.appendChild(dummy);
-
+        
             c.element = dummy;
             c.targetX = 0;
         
@@ -173,8 +161,8 @@ document.addEventListener('DOMContentLoaded', () => {
         const positionStringX = parallaxFactors.map(factor => `${-cameraX * factor}px`).join(', ');
 
         document.body.style.backgroundPositionX = positionStringX;
-        elements.cerca.style.backgroundPositionX = `${-cameraX}px`;
-        elements.cercaFundo.style.backgroundPositionX = `${-cameraX}px`;
+        elements.cerca.style.backgroundPositionX = `${-cameraX * 1.5}px`;
+        elements.cercaFundo.style.backgroundPositionX = `${-cameraX * 1.5}px`;
     }
 
     function cavalosEntrada() {
@@ -200,11 +188,11 @@ document.addEventListener('DOMContentLoaded', () => {
             else {
             c.pos = c.targetX;
             }
-
+        
             const screenX = c.pos - cameraX;
             c.element.style.transform = `translateX(${screenX}px)`;
             });
-
+        
             if (entraramTodos) {
                 clearInterval(intervaloEntrada);
                 cavalos.forEach(c => {
@@ -294,7 +282,6 @@ document.addEventListener('DOMContentLoaded', () => {
         const corridaProgresso = maxPos / totalPixels;
         
         cavalos.forEach(c => {
-            // Se já cruzou a linha de chegada, vai freando aos poucos
             if (c.pos >= totalPixels) {
                 c.speed *= 0.95;
                 if (c.speed < 0.1) c.speed = 0;
@@ -304,66 +291,42 @@ document.addEventListener('DOMContentLoaded', () => {
 
             let target = c.stats.max;
             
-            // Calcula a porcentagem de "Fôlego Extra" (escala de 0 a 1)
-            // Se stamina >= 50, é 1 (100%). Se for 0, é 0.
-            let folegoExtra = Math.min(Math.max(0, c.stats.stamina) / 50, 1); 
-
-            // --- APLICAÇÃO DAS ESTRATÉGIAS SUAVIZADAS ---
             if (c.strategy === estrategias.lider) { 
-                if (corridaProgresso < 0.60) {
-                    target *= 1.08; // Dispara na frente
-                } else {
-                    // Escala suave de 0.85 (exausto) até 0.95 (com fôlego)
-                    target *= (0.85 + (0.10 * folegoExtra)); 
-                }
+                if (corridaProgresso < 0.6) target *= 1.08;
+                else if (corridaProgresso > 0.8) target *= 0.88;
             }
             else if (c.strategy === estrategias.sentinela) { 
-                if (corridaProgresso < 0.60) {
-                    target *= 0.96; // Fica no meio poupando um pouco
-                } else {
-                    // Escala suave de 1.02 (exausto) até 1.12 (com fôlego)
-                    target *= (1.02 + (0.10 * folegoExtra));
-                }
+                if (corridaProgresso < 0.6) target *= 0.94;
+                else if (corridaProgresso < 0.85) target *= 1.12;
             }
             else if (c.strategy === estrategias.stalker) { 
-                if (corridaProgresso < 0.60) {
-                    target *= 0.92; // Punição inicial um pouco menor
-                } else {
-                    // Arrancada final: de 1.05 (exausto) até 1.20 (com fôlego total)
-                    target *= (1.05 + (0.15 * folegoExtra)); 
-                }
+                if (corridaProgresso < 0.7) target *= 0.90;
+                else if (corridaProgresso > 0.85) target *= 1.18;
             }
             
-            // --- FÍSICA E MOMENTUM ALEATÓRIO DA SEED ---
-            c.stats.momentum += (random() - 0.5) * 0.12;
+            c.stats.momentum += (Math.random() - 0.5) * 0.12;
             c.stats.momentum = Math.max(-0.6, Math.min(0.6, c.stats.momentum));
             target += c.stats.momentum;
             
-            if (random() < 0.025) target += 0.7 + random() * 0.5;
-            if (random() > 0.975) {
-                target -= 0.6 + random() * 0.7;
-                c.stats.momentum -= 0.25;
+            if (Math.random() < 0.025) target += 0.7 + Math.random() * 0.5;
+            if (Math.random() > 0.975) {
+            target -= 0.6 + Math.random() * 0.7;
+            c.stats.momentum -= 0.25;
             }
             
-            target += (random() - 0.5) * 0.5;
+            target += (Math.random() - 0.5) * 0.5;
             
-            // --- DRENO DE STAMINA BASEADO NO ESFORÇO ---
-            const straminaDreno = (c.speed * 0.003) + (random() * 0.005);
+            const straminaDreno = 0.012 + Math.random() * 0.01;
             c.stats.stamina -= straminaDreno;
             
-            // --- A RAMPA GERAL DE CANSAÇO ---
-            let fatorCansaco = 1.0;
-            if (c.stats.stamina < 40) {
-                // Cai suavemente de 1.0 até 0.75 conforme a stamina chega perto de zero
-                fatorCansaco = 0.75 + (0.25 * (Math.max(0, c.stats.stamina) / 40));
-            }
-            target *= fatorCansaco;
+            if (c.stats.stamina < 15) target *= 0.75;
+            else if (c.stats.stamina < 30) target *= 0.85;
+            else if (c.stats.stamina < 50) target *= 0.94;
             
-            // --- CÁLCULO FINAL DE VELOCIDADE (Aceleração) ---
-            const accel = c.stats.acceleration + (random() - 0.5) * 0.01;
+            const accel = c.stats.acceleration + (Math.random() - 0.5) * 0.01;
             const diff = target - c.speed;
             c.speed += diff * accel;
-            c.speed *= 0.998; // Atrito da pista
+            c.speed *= 0.998;
             
             c.pos += c.speed;
         });
@@ -500,8 +463,8 @@ document.addEventListener('DOMContentLoaded', () => {
             
             elements.bgLayer.style.backgroundPositionX = `${-cameraX * 0.1}px`;
             elements.groundLayer.style.backgroundPositionX = `${-cameraX}px`;
-            elements.cerca.style.backgroundPositionX = `${-cameraX}px`;
-            elements.cercaFundo.style.backgroundPositionX = `${-cameraX}px`;
+            elements.cerca.style.backgroundPositionX = `${-cameraX * 1.5}px`;
+            elements.cercaFundo.style.backgroundPositionX = `${-cameraX * 1.5}px`;
             
             constroiLinhaDeChegada();
             
@@ -514,7 +477,7 @@ document.addEventListener('DOMContentLoaded', () => {
             cavalos.forEach(c => {
                 const screenX = c.pos - cameraX;
                 c.element.style.transform = `translateX(${screenX}px)`;
-                updateMinimap(c);
+                updateMinimap(c); 
             });
             
             const liderMetros = Math.floor(lider.pos /corridaConfig.pixelsPorMetro);
@@ -547,8 +510,8 @@ document.addEventListener('DOMContentLoaded', () => {
                 
         elements.bgLayer.style.backgroundPositionX = `${-cameraX * 0.1}px`;
         elements.groundLayer.style.backgroundPositionX = `${-cameraX}px`;
-        elements.cerca.style.backgroundPositionX = `${-cameraX}px`;
-        elements.cercaFundo.style.backgroundPositionX = `${-cameraX}px`;
+        elements.cerca.style.backgroundPositionX = `${-cameraX * 1.5}px`;
+        elements.cercaFundo.style.backgroundPositionX = `${-cameraX * 1.5}px`;
     };
 
     inicializaCoisas();
