@@ -239,7 +239,7 @@ document.addEventListener('DOMContentLoaded', () => {
         </div>
         `).join('');
         
-        let tempoRestante = 15;
+        let tempoRestante = 30;
         elements.bettingTimer.textContent = `Tempo: ${tempoRestante}s`; 
         
         const intervaloOutrasApostas = setInterval(() => {
