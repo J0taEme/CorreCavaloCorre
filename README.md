@@ -1,6 +1,6 @@
-# 🐎 Corre Cavalo Corre!
+# 🐎 Horse Race
 
-Um jogo de corrida de cavalos com apostas, feito só com HTML, CSS e JavaScript
+Um jogo de corrida de cavalos com apostas, feito só com HTML, CSS e JavaScript — sem dependências e sem build.
 
 ![Screenshot do jogo](screenshot.png)
 
@@ -8,7 +8,7 @@ Um jogo de corrida de cavalos com apostas, feito só com HTML, CSS e JavaScript
 
 Abra o `index.html` no navegador. Só isso.
 
-Ou jogue pelo GitHub Pages: **https://j0taeme.github.io/CorreCavaloCorre/**
+Ou jogue pelo GitHub Pages: https://j0taeme.github.io/CorreCavaloCorre/
 
 ## Como jogar
 
