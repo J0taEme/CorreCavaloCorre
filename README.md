@@ -1,4 +1,4 @@
-# 🐎 Horse Race
+# 🐎 corre cavalo corre!
 
 Um jogo de corrida de cavalos com apostas, feito só com HTML, CSS e JavaScript — sem dependências e sem build.
 
